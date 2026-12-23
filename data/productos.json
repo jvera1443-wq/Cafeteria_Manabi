@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "nombre": "Espresso",
+    "precio": 1.5
+  },
+  {
+    "id": 2,
+    "nombre": "Capuchino",
+    "precio": 2.25
+  },
+  {
+    "id": 3,
+    "nombre": "Torta de chocolate",
+    "precio": 3
+  }
+]

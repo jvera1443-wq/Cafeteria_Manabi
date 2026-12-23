@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Servicios - Café Manabí</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+    <header class="encabezado">
+
+        <h1>Café Manabí</h1>
+
+        <nav class="menu" aria-label="Menú principal">
+            <a href="index.html">Inicio</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+
+    </header>
+
+    <main class="contenido">
+
+        <section>
+
+            <h2>Nuestros servicios</h2>
+
+            <img
+                src="img/postre.svg"
+                alt="Ilustración de un postre de chocolate"
+                width="400"
+            >
+
+            <form id="form-producto" novalidate>
+                <label for="nombre-producto">Nombre del producto:</label>
+                <input
+                    type="text"
+                    id="nombre-producto"
+                    name="nombre"
+                    required
+                >
+
+                <label for="precio-producto">Precio:</label>
+                <input
+                    type="number"
+                    id="precio-producto"
+                    name="precio"
+                    min="0"
+                    step="0.01"
+                    required
+                >
+
+                <button class="boton" type="submit">
+                    Agregar producto
+                </button>
+            </form>
+
+            <form id="form-buscar" class="buscador" role="search">
+                <label for="buscar-producto">Buscar producto:</label>
+                <input
+                    type="search"
+                    id="buscar-producto"
+                    name="buscar"
+                    placeholder="Ejemplo: capuchino"
+                >
+                <button class="boton" type="submit">Buscar</button>
+                <button
+                    id="limpiar-busqueda"
+                    class="boton"
+                    type="button"
+                >
+                    Mostrar todos
+                </button>
+            </form>
+
+            <p id="mensaje-api" role="status" aria-live="polite"></p>
+
+            <table>
+
+                <caption>Productos y precios de Café Manabí</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Producto</th>
+                        <th scope="col">Precio</th>
+                        <th scope="col">Acciones</th>
+                    </tr>
+                </thead>
+
+                <tbody id="lista-productos"></tbody>
+
+            </table>
+
+        </section>
+
+        <section>
+
+            <h3>Eventos</h3>
+
+            <p>
+                Organizamos catas y reuniones.
+                <a href="contacto.html">
+                    Consulta nuestra página de contacto para reservar.
+                </a>
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer class="pie">
+        <p>Café Manabí 2026</p>
+    </footer>
+
+</body>
+</html>
